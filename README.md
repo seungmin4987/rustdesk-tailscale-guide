@@ -19,7 +19,37 @@
 
 ---
 
-## 🚀 빠른 시작 (3단계)
+## 🤖 가장 쉬운 방법: AI 에이전트에게 맡기기
+
+Claude Code, Codex, Cursor, Gemini CLI 같은 AI 코딩 에이전트가 있다면, 이 저장소를 **조작당할 컴퓨터**에 받아 에이전트에게 맡기면 됩니다.
+에이전트는 [`AGENTS.md`](AGENTS.md)(에이전트용 작업 지침서)를 읽고 환경을 스스로 파악해 설치·설정·검증까지 진행합니다.
+OS(Ubuntu/Fedora/Arch, Windows, macOS), 그래픽카드, 로그인 관리자 차이도 지침서에 들어 있습니다.
+
+```bash
+git clone https://github.com/seungmin4987/rustdesk-tailscale-guide.git
+cd rustdesk-tailscale-guide
+claude          # 또는 codex, gemini, cursor 등 쓰는 에이전트 실행
+```
+
+에이전트에게 이렇게 말하세요:
+
+> 이 컴퓨터를 원격으로 조작할 수 있게 AGENTS.md대로 RustDesk + Tailscale 설정해 줘. 조작은 아이패드로 할 거야.
+
+Claude Code라면 슬래시 명령 하나로도 됩니다: `/setup-remote-desktop 아이패드로 조작할 거야`
+
+**사람이 직접 해야 하는 것** (에이전트가 그때그때 안내합니다):
+
+- Tailscale 로그인 (에이전트가 보여 주는 주소를 브라우저에서 열기)
+- 관리자(sudo) 비밀번호 입력 — 에이전트는 비밀번호를 대신 입력하지 않습니다. Claude Code에서는 `! sudo -v` 를 한 번 입력하면 몇 분간 에이전트가 이어서 진행할 수 있습니다.
+- RustDesk 접속 비밀번호 정하기
+- 화면 세션 재시작·재부팅 승인, macOS의 화면 기록 권한 허용
+- 조작할 기기(태블릿·아이패드)에 앱 2개 설치
+
+에이전트는 끝나면 **접속 주소(100.x.y.z)와 되돌리는 방법**을 정리해 보고합니다.
+
+---
+
+## 🚀 직접 하기: 빠른 시작 (3단계)
 
 ### 0단계. Tailscale 계정 만들기 (1분)
 
@@ -123,6 +153,8 @@ Tailscale 관리 페이지 https://login.tailscale.com/admin/machines 에서
 ## 📁 저장소 구성
 
 ```
+AGENTS.md                      AI 에이전트용 작업 지침서 (CLAUDE.md · GEMINI.md · .github/copilot-instructions.md 가 가리킴)
+.claude/commands/              Claude Code 슬래시 명령 /setup-remote-desktop
 scripts/
 ├── setup-linux-host.sh        Linux 자동 설정 (sudo bash 로 실행)
 ├── setup-windows-host.bat     Windows 자동 설정 (더블클릭)

@@ -1,6 +1,6 @@
 # 2. Linux (Ubuntu) 호스트 설정
 
-> 💡 **자동으로 하려면:** `sudo bash scripts/setup-linux-host.sh` 가 이 문서의 내용을 단계별로 물어보며 대신 해 줍니다. ([README 빠른 시작](../README.md#-빠른-시작-3단계)) 아래는 직접 하거나 원리를 알고 싶을 때 보세요.
+> 💡 **자동으로 하려면:** `sudo bash scripts/setup-linux-host.sh` 가 이 문서의 내용을 단계별로 물어보며 대신 해 줍니다. ([README 빠른 시작](../README.md#-직접-하기-빠른-시작-3단계)) 아래는 직접 하거나 원리를 알고 싶을 때 보세요.
 
 조작당할 Linux 컴퓨터에 RustDesk를 설치하고, 재부팅 후에도 항상 원격 접속이 되도록 만듭니다.
 Ubuntu 22.04 / 24.04 + GNOME 기준입니다.

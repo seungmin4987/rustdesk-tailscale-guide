@@ -1,6 +1,6 @@
 # 3. Windows 호스트 설정
 
-> 💡 **자동으로 하려면:** `scripts/setup-windows-host.bat` 을 더블클릭하면 이 문서의 내용을 대신 해 줍니다. ([README 빠른 시작](../README.md#-빠른-시작-3단계))
+> 💡 **자동으로 하려면:** `scripts/setup-windows-host.bat` 을 더블클릭하면 이 문서의 내용을 대신 해 줍니다. ([README 빠른 시작](../README.md#-직접-하기-빠른-시작-3단계))
 
 조작당할 Windows PC에 RustDesk를 설치합니다.
 
